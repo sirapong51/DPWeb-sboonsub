@@ -1,0 +1,11 @@
+body {
+    font-family: sans-serif;
+    padding: 20px;
+}
+
+#ft_list div {
+    margin-top: 8px;
+    padding: 8px;
+    border: 1px solid gray;
+    cursor: pointer;
+}

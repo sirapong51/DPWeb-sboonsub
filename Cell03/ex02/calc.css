@@ -1,0 +1,10 @@
+body {
+    font-family: sans-serif;
+    padding: 20px;
+}
+
+input,
+select {
+    font-size: 16px;
+    padding: 4px;
+}

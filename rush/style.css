@@ -1,0 +1,122 @@
+/* ตัวแปรสีหลักของเว็บ (เปลี่ยนค่าตรงนี้ทีเดียวเปลี่ยนได้ทั้งเว็บ) */
+:root {
+    --bg: #14100d;
+    --card: #221b16;
+    --text: #fff7ed;
+    --accent: #f59e0b;
+}
+
+/* เมื่อปุ่ม JS เติมคลาส light ที่ body จะสลับเป็นโหมดสว่าง */
+body.light {
+    --bg: #fffaf3;
+    --card: #ffffff;
+    --text: #1f1610;
+    --accent: #d97706;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: sans-serif;
+    background: var(--bg);
+    color: var(--text);
+}
+
+/* ติดด้านบนตลอดเวลาขณะเลื่อนหน้าจอ */
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 24px;
+    background: var(--card);
+    border-bottom: 1px solid rgba(128, 128, 128, 0.25);
+}
+
+.navbar a {
+    color: var(--text);
+    text-decoration: none;
+    margin-right: 14px;
+}
+
+.logo {
+    font-weight: bold;
+    color: var(--accent) !important;
+}
+
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    align-items: center;
+    padding: 40px 24px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.hero img {
+    width: 100%;
+    border-radius: 14px;
+    object-fit: cover;
+}
+
+.section {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 40px 24px;
+}
+
+.filters {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 16px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+.card {
+    background: var(--card);
+    padding: 16px;
+    border-radius: 12px;
+    border: 1px solid rgba(128, 128, 128, 0.2);
+}
+
+.cart-box {
+    margin-top: 24px;
+    background: var(--card);
+    padding: 16px;
+    border-radius: 12px;
+}
+
+button, .btn {
+    display: inline-block;
+    padding: 8px 14px;
+    border: none;
+    border-radius: 8px;
+    background: var(--accent);
+    color: #14100d;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+/* หน้าจอมือถือ: เปลี่ยนจากหลายคอลัมน์เป็น 1 คอลัมน์ */
+@media (max-width: 768px) {
+    .hero, .grid {
+        grid-template-columns: 1fr;
+    }
+}

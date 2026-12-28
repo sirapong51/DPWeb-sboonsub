@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pleum Fat Fast Food</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- แถบเมนูด้านบน: ใช้ position: sticky ใน CSS เพื่อให้เลื่อนตามตลอด -->
+    <header class="navbar">
+        <a class="logo" href="#home">Pleum Fat Fast Food</a>
+        <nav>
+            <a href="#menu">เมนู</a>
+            <a href="#about">เกี่ยวกับร้าน</a>
+            <a href="#contact">ติดต่อ</a>
+        </nav>
+        <!-- ปุ่ม JS ตัวที่ 1: สลับธีมมืด/สว่าง -->
+        <button id="theme-btn" type="button">โหมดสว่าง</button>
+    </header>
+
+    <!-- ส่วนที่ 1: หัวข้อหลัก + รูปภาพจริง (<img>) -->
+    <section id="home" class="hero">
+        <div>
+            <h1>Pleum Fat Fast Food</h1>
+            <p>เบอร์เกอร์โฮมเมดย่างกระทะร้อน ทำตามออเดอร์ทุกชิ้น</p>
+            <a class="btn" href="#menu">ไปดูเมนู</a>
+        </div>
+        <img src="burger.png" alt="เบอร์เกอร์เนื้อชีส">
+    </section>
+
+    <!-- ส่วนที่ 2: เมนู + กรองหมวดหมู่ + ตะกร้าอย่างง่าย -->
+    <section id="menu" class="section">
+        <h2>เมนูของเรา</h2>
+
+        <!-- ปุ่ม JS ตัวที่ 2: กรองหมวดหมู่ -->
+        <div class="filters">
+            <button type="button" onclick="filterMenu('all')">ทั้งหมด</button>
+            <button type="button" onclick="filterMenu('beef')">เนื้อ</button>
+            <button type="button" onclick="filterMenu('chicken')">ไก่</button>
+        </div>
+
+        <div id="menu-list" class="grid"></div>
+
+        <div class="cart-box">
+            <h3>ตะกร้าสินค้า</h3>
+            <ul id="cart-list"></ul>
+            <p>ยอดรวม: <strong id="cart-total">0</strong> บาท</p>
+        </div>
+    </section>
+
+    <!-- ส่วนที่ 3: เกี่ยวกับร้าน -->
+    <section id="about" class="section">
+        <h2>เกี่ยวกับร้าน</h2>
+        <p>เราคัดเนื้อและขนมปังสดใหม่ทุกวัน เน้นรสชาติเข้มข้นและบริการรวดเร็ว</p>
+    </section>
+
+    <!-- ส่วนที่ 4: ติดต่อและเวลาเปิด -->
+    <section id="contact" class="section">
+        <h2>ติดต่อและเวลาเปิด</h2>
+        <p>เปิดทุกวัน 11:00 - 22:00 น. | โซนใกล้ 42 Bangkok</p>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
